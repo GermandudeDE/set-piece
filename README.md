@@ -214,3 +214,9 @@ tests/                       64 vitest cases
 * Style findings from LanguageTool (`picky` level) are advisory and are weighted low in accuracy.
 * The 0–15 points chip and the S/A/B/C grade letter are presentation only; the 0–100 total is what the rubric computes.
 * The film summaries are paraphrase; never present them to a teacher as quotations.
+
+## Screenshot
+
+The start screen of the local build, before any set has been played.
+
+![Set Piece start screen](docs/screenshot-app.png)
