@@ -1,0 +1,233 @@
+{
+  "generatedAt": "2026-12-09T21:59:22.451Z",
+  "note": "Public-domain texts (Project Gutenberg / Project Gutenberg Australia). Nineteen Eighty-Four is public domain in Germany since 2021 (Orwell died 1950). Film passages in media-summaries.ts are hand-written and flagged verbatim:false.",
+  "sources": [
+    {
+      "key": "macbeth",
+      "work": "Macbeth",
+      "author": "William Shakespeare",
+      "year": 1606,
+      "medium": "drama",
+      "themes": [
+        "shakespeare",
+        "power",
+        "identity"
+      ],
+      "url": "https://www.gutenberg.org/cache/epub/1533/pg1533.txt",
+      "bytes": 128340,
+      "checksum": "1371a47e68246197",
+      "sentences": 967,
+      "groups": 560,
+      "status": "ok"
+    },
+    {
+      "key": "hamlet",
+      "work": "Hamlet",
+      "author": "William Shakespeare",
+      "year": 1601,
+      "medium": "drama",
+      "themes": [
+        "shakespeare",
+        "identity",
+        "power"
+      ],
+      "url": "https://www.gutenberg.org/cache/epub/1524/pg1524.txt",
+      "bytes": 204287,
+      "checksum": "31584c1979577943",
+      "sentences": 1600,
+      "groups": 914,
+      "status": "ok"
+    },
+    {
+      "key": "sonnets",
+      "work": "Shakespeare's Sonnets",
+      "author": "William Shakespeare",
+      "year": 1609,
+      "medium": "poetry",
+      "themes": [
+        "shakespeare",
+        "identity"
+      ],
+      "url": "https://www.gutenberg.org/cache/epub/1041/pg1041.txt",
+      "bytes": 118546,
+      "checksum": "4a3a5466591e30ca",
+      "sentences": 821,
+      "groups": 155,
+      "status": "ok"
+    },
+    {
+      "key": "nineteen-eighty-four",
+      "work": "Nineteen Eighty-Four",
+      "author": "George Orwell",
+      "year": 1949,
+      "medium": "novel",
+      "themes": [
+        "dystopia",
+        "power",
+        "language"
+      ],
+      "url": "https://gutenberg.net.au/ebooks01/0100021.txt",
+      "bytes": 588097,
+      "checksum": "8f7ff2b6527efe29",
+      "sentences": 1600,
+      "groups": 670,
+      "status": "ok"
+    },
+    {
+      "key": "frankenstein",
+      "work": "Frankenstein",
+      "author": "Mary Shelley",
+      "year": 1818,
+      "medium": "novel",
+      "themes": [
+        "identity",
+        "power"
+      ],
+      "url": "https://www.gutenberg.org/cache/epub/84/pg84.txt",
+      "bytes": 446582,
+      "checksum": "2b97b7f8aad50864",
+      "sentences": 1600,
+      "groups": 491,
+      "status": "ok"
+    },
+    {
+      "key": "heart-of-darkness",
+      "work": "Heart of Darkness",
+      "author": "Joseph Conrad",
+      "year": 1899,
+      "medium": "novel",
+      "themes": [
+        "postcolonial",
+        "identity"
+      ],
+      "url": "https://www.gutenberg.org/cache/epub/219/pg219.txt",
+      "bytes": 232926,
+      "checksum": "1bcdf0a1ac611dd6",
+      "sentences": 1600,
+      "groups": 154,
+      "status": "ok"
+    },
+    {
+      "key": "kim",
+      "work": "Kim",
+      "author": "Rudyard Kipling",
+      "year": 1901,
+      "medium": "novel",
+      "themes": [
+        "postcolonial",
+        "identity"
+      ],
+      "url": "https://www.gutenberg.org/cache/epub/2226/pg2226.txt",
+      "bytes": 609649,
+      "checksum": "5977aca9cd4cf48e",
+      "sentences": 1600,
+      "groups": 1056,
+      "status": "ok"
+    },
+    {
+      "key": "great-gatsby",
+      "work": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "year": 1925,
+      "medium": "novel",
+      "themes": [
+        "american-dream",
+        "identity"
+      ],
+      "url": "https://www.gutenberg.org/cache/epub/64317/pg64317.txt",
+      "bytes": 296899,
+      "checksum": "ce760ec377accd35",
+      "sentences": 1600,
+      "groups": 545,
+      "status": "ok"
+    },
+    {
+      "key": "modest-proposal",
+      "work": "A Modest Proposal",
+      "author": "Jonathan Swift",
+      "year": 1729,
+      "medium": "essay",
+      "themes": [
+        "language",
+        "power"
+      ],
+      "url": "https://www.gutenberg.org/cache/epub/1080/pg1080.txt",
+      "bytes": 39525,
+      "checksum": "331340f2ada84a7f",
+      "sentences": 59,
+      "groups": 14,
+      "status": "ok"
+    },
+    {
+      "key": "souls-of-black-folk",
+      "work": "The Souls of Black Folk",
+      "author": "W. E. B. Du Bois",
+      "year": 1903,
+      "medium": "essay",
+      "themes": [
+        "identity",
+        "postcolonial",
+        "american-dream"
+      ],
+      "url": "https://www.gutenberg.org/cache/epub/408/pg408.txt",
+      "bytes": 425401,
+      "checksum": "87f8e832484792b7",
+      "sentences": 1600,
+      "groups": 341,
+      "status": "ok"
+    },
+    {
+      "key": "walden",
+      "work": "Walden",
+      "author": "Henry David Thoreau",
+      "year": 1854,
+      "medium": "essay",
+      "themes": [
+        "globalisation",
+        "identity"
+      ],
+      "url": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+      "bytes": 664802,
+      "checksum": "2d9a76a2e3e8195c",
+      "sentences": 1600,
+      "groups": 363,
+      "status": "ok"
+    },
+    {
+      "key": "jfk-inaugural",
+      "work": "Inaugural Address",
+      "author": "John F. Kennedy",
+      "year": 1961,
+      "medium": "speech",
+      "themes": [
+        "american-dream",
+        "power",
+        "language"
+      ],
+      "url": "https://www.gutenberg.org/cache/epub/3/pg3.txt",
+      "bytes": 27497,
+      "checksum": "b87eb8787607d9a1",
+      "sentences": 47,
+      "groups": 9,
+      "status": "ok"
+    },
+    {
+      "key": "give-me-liberty",
+      "work": "Give Me Liberty or Give Me Death",
+      "author": "Patrick Henry",
+      "year": 1775,
+      "medium": "speech",
+      "themes": [
+        "american-dream",
+        "language",
+        "power"
+      ],
+      "url": "https://www.gutenberg.org/cache/epub/6/pg6.txt",
+      "bytes": 26443,
+      "checksum": "a5d5b114cf5dde66",
+      "sentences": 74,
+      "groups": 5,
+      "status": "ok"
+    }
+  ]
+}
